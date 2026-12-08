@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in Bright doesn't work, crashes or gives a wrong result
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this! The more precisely we can reproduce it, the faster we can fix it.
+        **Please don't attach data you are not allowed to share.** A small made-up example that shows the same problem is perfect.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem. If Bright showed an error message, copy it here.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which analysis or menu, which options, which kind of data?
+      placeholder: |
+        1. Open a CSV with ...
+        2. Analyses › Classical tests › ...
+        3. Tick ...
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+      description: If a result looks wrong, which software or value did you compare it with (e.g. R, SPSS, JASP)?
+  - type: input
+    id: version
+    attributes:
+      label: Bright version
+      description: File › About in the program
+      placeholder: e.g. 0.9.8
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Installed or portable?
+      options:
+        - Installer (.exe)
+        - Portable (.zip)
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: e.g. Windows 11
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or files
+      description: Drag screenshots or a small example file here.
